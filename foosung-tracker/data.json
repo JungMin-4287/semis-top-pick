@@ -1,7 +1,7 @@
 {
   "latest": {
-    "as_of": "2026-12-09T19:41:56.373696+08:00",
-    "source_date": "2026-12-08",
+    "as_of": "2026-12-10T11:20:22.792351+08:00",
+    "source_date": "2026-12-10",
     "prices": {
       "concentrate": {
         "value": 379000,
@@ -381,6 +381,15 @@
       "wc_powder": 830,
       "wf6_5n": 1801.0,
       "note": "auto collector"
+    },
+    {
+      "date": "2026-12-10",
+      "concentrate": 379000,
+      "apt": 565000,
+      "w_powder": 870,
+      "wc_powder": 830,
+      "wf6_5n": 1801.0,
+      "note": "auto collector"
     }
   ],
   "events": [
@@ -419,6 +428,13 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWJkMWkyWFhfMV95bTRxLUJpUkxxMDJva3NGZEZJN1RQUm9GREYxcGliN2RNMXMwQUdXTUZsbVJ3SUdsMVFveFJRaXNBWjhuS0RjeVFwNndjSk9IRG9LbzVIR0xYNi1jR0JzSDIwNFI3eldSN2VqNlBFZ3NadWlBUlFqYkxROXJ1RDlUaG40cEJWQVlvVjNfd3MtVktFM2dHdEw5UGdjNXc0WmZqSUtEb3huYnJodkRVQW96MWNEaVJWeHd6dEV5bUtzY1FjWE3SAc8BQVVfeXFMUG15YzB1WnNWQ0oyYjA0RV9LeFgzVkhkYkVDWGJPWVRwa3Z5SXBTQ1RrenEybHJTbjZBdkZSSjZ0cE5EdHF2eDlLNF96Smp0TzJXVjd6SEZLVk5SVWkxUVF0NGtvNEh5RGJoQlFndWlYN1ZoM2JvS0lGU3BjWnp3RnpBUGhSaDJYbVUzTE8xTE5KcUxidVNuM3Y0UUZwRTJ0WTAxSFBRWDlBYzdkbDM4bnJEckNsdS1BMzQwNXVEWEdPdUw4blg4VjBOeDIyaVNJ?oc=5"
     },
     {
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "title": "What does the relationship between Chinese and Western tungsten markets look like? | Tungsten Explained Episode 5 - Fastmarkets",
+      "source": "Fastmarkets",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN3hFOXBfVUY5NVcyTW50b1RjVkVkSEttcHBZOTRrS0N6bklhOTF2X0JiVjRzMEg2b0dsMEl6NWtfWmJtU3g3dGg0WjhuWmF0c04xeWtLbnlFcFlQS0FTal9teUhWVzVLYmkzaDkxVFdnR19qUkNuMk0yNXZnbnFLY3FXNXI3T0xoM1Z3Vm05am02cjlqbDl4NlRyTzg1ZkVOY295VTNjZFlUY3Jqc0hfYzA5aGZBcENzdGp1cFR6VHVIbmMtVDU2azVtN1RtMm5mQ1B1LVlZMmtUMlIzaS1LLTNR?oc=5"
+    },
+    {
       "published": "Fri, 04 Dec 2026 08:25:00 GMT",
       "title": "Tungsten Prices Spiral Out of Control, Sparking a 'Perfect Storm' as Mentions on US Corporate Earnings Calls Soar to 373 - BigGo Finance",
       "source": "BigGo Finance",
@@ -433,13 +449,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTFNc0NDLXIyYWsyelFROHd4TDhPMWFZaEwzRmkxNUNoLW83RGE5Q0dHOEZ5WEdDZmIwcmszYS00NzJlU3MzcVd6OVVKTkJaU0dnbmJuQW9qMHhTMHJ6Sy13a1VxUGthQnMxQzhJd1h6RHh3WnNMRFZMdklXMVhmbEJZMkFCM0ltR1RxSTM5N1VZejhmUWt1dGFnbmRLWVZPVXJ0c2VqZVEwZ3VvMTVyMnZXYWliZFdWT19oSFIwUzNJbEVJeHFDblpYMzR0LVExWWQyd18wbHZod25t?oc=5"
     },
     {
-      "published": "Thu, 03 Dec 2026 15:04:29 GMT",
-      "title": "Tungsten Explained: Full Series with Claire Patel-Campbell - Fastmarkets",
-      "source": "Fastmarkets",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeW9SV0lNeTNPeUJkeHlLUE1EUmlEc2pvbEJab0Z2N1I3M1Y4YmlWTnVEVzNLaFNBM1FobEh1TG00YzdYWTVYTldYRURrUEloQXVpUU1UbzZQemdjVThkYXN2dF9iaHJUeS1fVDBnQk1RbV9MeHdlU1ZMVnptZnNVTEY4dGZsa0xHd0dKU0lQOVk1SkpCYlFxRFVwSQ?oc=5"
-    },
-    {
       "published": "Thu, 03 Dec 2026 00:50:06 GMT",
       "title": "Pinnacle completes acquisition of APT Tungsten - Investing News Network",
       "source": "Investing News Network",
@@ -452,13 +461,6 @@
       "source": "The Observatory of Economic Complexity",
       "stage": "materials",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10eTJ1cVpaa2RfUWhKc1d0UDNvOUNzM3ZaRlJjMVdyQW94TnJPTFg3UE9FX293WGQyR1d0Z2lRbklqRXZqWDVKQ3VTZmZjOHpFVjl6TXFPcw?oc=5"
-    },
-    {
-      "published": "Sat, 05 Dec 2026 04:04:21 GMT",
-      "title": "Tungco selects Caldwell County for $33M tungsten recycling project, plans 70 jobs - WPSD Local 6",
-      "source": "WPSD Local 6",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVVZXYTlhdU5ndlVEUTF6bm9hd2lOdFoybWd0bDF1WE1uRmd3cVFQVk9saklweHViR3RzLVdFaDJRelhUbC1OUVh6TkZoSXRMZjVpekhaYlg3NEtTVDQ3X055RVNJZjl4bnZSUTFxYUZnMDRXRmJBckNlWEc1cUZXMkxSam1JLW0xckhMQ0VjcVo4SGNKSERtSk1RXy1ENXBMN2k0aGwxekt1cHN6eTlwcjJxVVlyWHhXV0FKODVXdm9RNGlPSkpacFg0aXJGaHFEZDY3bnBLR1pxcW5SMHlBR2FlMGlpRU82SXEwZUFTWURzNVE?oc=5"
     },
     {
       "published": "Sun, 29 Nov 2026 08:00:00 GMT",
@@ -482,6 +484,13 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvcmpEWUVtMUdRaVA0Mjh4bXkwLTBGdEJWNUZVa0F4bXRubWdvNENMaDhJQ1p3QXhUYVdXb1hjR1djblJtT2tTQkYzQzFEdG5WbnMydlFGSEpwbm1J?oc=5"
     },
     {
+      "published": "Sat, 05 Dec 2026 04:04:21 GMT",
+      "title": "Tungco selects Caldwell County for $33M tungsten recycling project, plans 70 jobs - WPSD Local 6",
+      "source": "WPSD Local 6",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVVZXYTlhdU5ndlVEUTF6bm9hd2lOdFoybWd0bDF1WE1uRmd3cVFQVk9saklweHViR3RzLVdFaDJRelhUbC1OUVh6TkZoSXRMZjVpekhaYlg3NEtTVDQ3X055RVNJZjl4bnZSUTFxYUZnMDRXRmJBckNlWEc1cUZXMkxSam1JLW0xckhMQ0VjcVo4SGNKSERtSk1RXy1ENXBMN2k0aGwxekt1cHN6eTlwcjJxVVlyWHhXV0FKODVXdm9RNGlPSkpacFg0aXJGaHFEZDY3bnBLR1pxcW5SMHlBR2FlMGlpRU82SXEwZUFTWURzNVE?oc=5"
+    },
+    {
       "published": "Sun, 29 Nov 2026 23:13:00 GMT",
       "title": "Resolution Minerals makes significant tungsten discovery at Golden Gate South in Idaho - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -489,14 +498,7 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVVhGU3FYTHdRaEk2djRXdmd1R3BvWTlTSjBaTWVBZks1S2Y5S1JiMWVlZEM3UUtfUy1DeUNsakpGZmhjcHhjcV9aSnY2SFdLNDd1UFRSMHdScllJemRGWk1hNjBxYUU1SjBod0NkMlJVbVRoR2w1bU5iTHVYZUtjbXFpSDBsSmFiNXg3ZDJ6YmhZdjJDUExxR2FCOS01eWhjREJYcjQ4LWVIRERBdGhWSDk4Z3lhZVE?oc=5"
     },
     {
-      "published": "Wed, 25 Nov 2026 15:00:00 GMT",
-      "title": "The Tungsten-Silicone Contact Lens Curing Underwater Drone Blindness | Newswise - Newswise",
-      "source": "Newswise",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazM3R2M3bHNjb0FqNUtmRUpXUGZKLUc4NXVoSjNua1N1c1dWV0xuUnJGaF84N0FCeWItTGV5X21PTlFsT1R4NWRqOVdqLTFieWNfZmtCWDAyUTk4NFl1VFd5YmpoQlp2YlpRRlA2QXAzYmNxZ00xN1o0NjFvZVJuaTVrbHd5U0hnemF0bVZtWS1tQ19mSFltdEZ0QTlJWFVDR2NES9IBpAFBVV95cUxQazM3R2M3bHNjb0FqNUtmRUpXUGZKLUc4NXVoSjNua1N1c1dWV0xuUnJGaF84N0FCeWItTGV5X21PTlFsT1R4NWRqOVdqLTFieWNfZmtCWDAyUTk4NFl1VFd5YmpoQlp2YlpRRlA2QXAzYmNxZ00xN1o0NjFvZVJuaTVrbHd5U0hnemF0bVZtWS1tQ19mSFltdEZ0QTlJWFVDR2NESw?oc=5"
-    },
-    {
-      "published": "Mon, 07 Dec 2026 16:53:50 GMT",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
       "title": "FAQ: Tungsten APT Rotterdam/Baltimore (Fastmarkets) Futures - CME Group",
       "source": "CME Group",
       "stage": "APT",
@@ -510,6 +512,27 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDJCSEw1S3FOMzYtZ0ZzMkEyd3k3dXdFZHJvNkgtX2FRT3dEbWtwWDdUWGFIUHNUSFAxZnFaWnl4YUFoN0VxZmoyQUhUZ3NiRTJBWDV5cXdqXzk2d3gweHRvYjFfQTdpVzhUbFF6V3VvbHR6NUhwT2RJNXRMaTlSZjczdG9XV2tvb1IybWpNSGNMa2p3ZDdCMlQ3M3AwNDRtaFVJWnQzQnV3UEs1ejVaZzYzZw?oc=5"
     },
     {
+      "published": "Thu, 03 Dec 2026 15:04:29 GMT",
+      "title": "Tungsten Explained: Full Series with Claire Patel-Campbell - Fastmarkets",
+      "source": "Fastmarkets",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeW9SV0lNeTNPeUJkeHlLUE1EUmlEc2pvbEJab0Z2N1I3M1Y4YmlWTnVEVzNLaFNBM1FobEh1TG00YzdYWTVYTldYRURrUEloQXVpUU1UbzZQemdjVThkYXN2dF9iaHJUeS1fVDBnQk1RbV9MeHdlU1ZMVnptZnNVTEY4dGZsa0xHd0dKU0lQOVk1SkpCYlFxRFVwSQ?oc=5"
+    },
+    {
+      "published": "Tue, 01 Dec 2026 22:55:36 GMT",
+      "title": "Resolution Minerals makes significant tungsten discovery - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0ZzYmJCS0ozdDRXVkV0RVRNcUxmRnJINFlXWTQxYWdqSFVlZlMyTElaYTRYVjZNcG9NM3h0RXJGZ1JLZXZCM3NTZGZORXdndmFid2FvMWFUYUlReVVvdFNwWU5lSUNJbHVCQUIzb1B3YjRfUHZOeTl4SXY2aUlCdkx2Z2VQRGs5dE1QR1A1WDhMc0hfNXZMag?oc=5"
+    },
+    {
+      "published": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "title": "Tungsten APT Rotterdam/Baltimore (Fastmarkets) - CME Group",
+      "source": "CME Group",
+      "stage": "APT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDBPZURLSHFOaUR6Y3ltSzJRajNXai1Jb3R2ZlREd3puakE2NDlsZkpoWTBTaEFOclFLX05aaG1DMnZZZjRoUml0NkVKZk5Xa2FLRnQwQURyZmRHcmtrbVhhYTd1Q3RueGJpaTJxbzhmQUlkMGdxU1oycl9vMU5YZERqS09RU2sycTVwMFBrWHB1MHlVa0tRek9ZaUVIQi1j?oc=5"
+    },
+    {
       "published": "Tue, 08 Dec 2026 15:22:03 GMT",
       "title": "First trades take place under CME Group tungsten futures contract - Fastmarkets",
       "source": "Fastmarkets",
@@ -517,25 +540,25 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblJIMDI2RUs4aWE0TDd0V25lUGZvOTAxdnBKZE1WWHNKNWxGTGJoVnZ2VkUtcnE2M0o0cWFCX0NEYlVZWEpUa1M3YkR3X0VlMnFKU3dnQi1IdWNJaXNtUWItWlZYU2RNc2pWZzFWXy1ZWm1mY09CN09rTHVvZWhFTTRfYjQ3Q0M2d0ZQaElneV9YcFh2Y0xBVW5HOV81ZW0wR0lyS1Rn?oc=5"
     },
     {
-      "published": "Tue, 01 Dec 2026 22:44:00 GMT",
-      "title": "Resolution Minerals unlocks simpler tungsten processing route at Horse Heaven in Idaho - Yahoo Finance Australia",
-      "source": "Yahoo Finance Australia",
-      "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjMxYWZjNEtBNThPNmpQMC1lZjBKeFRaeDZ0NlJ5S0RZZ3U2Vm1YcTQ0RUlqRFoxTHBwNnVYZElpbW5BUmJTUTdLYTM0OWVsUy15OTRMSWFYeE5ZZnJjZklVNXpKVWhIWGlfbDdNWlJRZXpCR2lwWS1mdllOYl9SSXlzLWN6WWo0a0RsWDVocUdrM2F3VllENA?oc=5"
-    },
-    {
-      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "title": "Tungsten APT Rotterdam/Baltimore (Fastmarkets) - CME Group",
-      "source": "CME Group",
-      "stage": "APT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDBPZURLSHFOaUR6Y3ltSzJRajNXai1Jb3R2ZlREd3puakE2NDlsZkpoWTBTaEFOclFLX05aaG1DMnZZZjRoUml0NkVKZk5Xa2FLRnQwQURyZmRHcmtrbVhhYTd1Q3RueGJpaTJxbzhmQUlkMGdxU1oycl9vMU5YZERqS09RU2sycTVwMFBrWHB1MHlVa0tRek9ZaUVIQi1j?oc=5"
-    },
-    {
       "published": "Wed, 02 Dec 2026 14:50:00 GMT",
       "title": "Craig Lindsay on Resolution Minerals’ Significant Tungsten Discovery at Idaho’s Horse Heaven Project - InvestorNews",
       "source": "InvestorNews",
       "stage": "mine/concentrate",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFoyRVNkSTNQcm9tcV9GYjZVbk5la0lIb2NCWWVuVmNuWEc1N0dvUFFzTExrcmt6aDZ5UlZYOWE5ZWlkSmxGOE5aZ2JVOWZVenM5c1VQRkpCRDBmaW1OOC00QkFlOFZUMkpvWjBnNTRlY3lMQ2RnWTJicE5Bbzk5N1F1M0V1RHB0QjFXRWNtdVVHUGxYN3p0VGpxR1ByR0h3TmR4czJnMER4cmJBd0R4MHNTZkFvOTZOamZ1YXVWVWpzU2dDeTd4OXBuR0ZPd083LV9iMlBKdlAxbmF2TGgyVnB6QjVzZFF1N0E?oc=5"
+    },
+    {
+      "published": "Wed, 09 Dec 2026 19:57:14 GMT",
+      "title": "Rising Industrial Demand Tests Tungsten Supply Chains - CME Group",
+      "source": "CME Group",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUzIzbHJ1VHZuNEQ5OWhaZHhMQVZ3TDduQXEwTXlrLWVKQXJDSUttX3kzdUstNUhQN2JONzBla2xYN0dXeExkcnRxd0YyY0U5LW1QLXM2eG5TallnRTJhLXd2SVFrZ1hSb1RIN0RlRTl6NFJTdmRxMFV6R2ctRWJacEpsTUF3QVZod2tHQ1l1c2FuTndFZzEtU2l5Qm5ieUNNS2NNT1dYWnZ2QTM0Sm4ydFZJUVpib0RNRkNUZFdYbU5PeERpcFFlRUtReWh6T2Rsa0M2NjV4eU4wMXJMa05tVVpRaG5fOXNadUZvdWlxNlNfc0x4RjRJXzFGTUg?oc=5"
+    },
+    {
+      "published": "Mon, 30 Nov 2026 14:10:00 GMT",
+      "title": "Gunnison Copper teams up with Guardian Metal to explore copper-tungsten materials for defense 3D printing - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUVZcWttTzBMUjg5QUVxanhMVk1HaHlFZ0R3RjNVS0QwWUphQmRsb2R3cmpZYUNQWUlRSkZ6S1JtMjFkV0pqVVNVWnRaRVJSalJVcTFGWGNaQTVhZ1ltYW5HQkJfaHNVVjkzTGpKQ2F2Ni1ZRGlseFFKTTM2S0k3NUFuVjdUbTNPclZrdkV2X1ktV0Q0TmZ2cw?oc=5"
     },
     {
       "published": "Tue, 01 Dec 2026 16:00:00 GMT",
@@ -552,11 +575,11 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRZHQyVGZqRGFZTmVqMXl5TUhFYWFzVUpzOVpWYjRxUXJzakhsT2ZzVzlwV19mWjVnT0E2dDlWbU04M0hQRjgyY0FuXzFTOVBOTWRYTGp1MDZkYjF0?oc=5"
     },
     {
-      "published": "Wed, 02 Dec 2026 15:18:15 GMT",
-      "title": "US tungsten supply faces a ‘perfect storm’ as defence demand surges - Mining.com",
-      "source": "Mining.com",
-      "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWl5VEhERC1uMk9UMWZyQzBpUXVMUEFWbk9LU0VLdncwUldyOXF4cll0SWs0SHh3T1FPNkFiTkMtSG95ZVZpQUdUazY1dDBQOVJranNSYWREZjRRVHBBRHNSd2tyMVBhN1NERlUwRFdqT3VrcFR2MEd2Q3Zjekt0TkpQVGFXWHFvWEg3RVljSVlNVENIUDZsbDZjdw?oc=5"
+      "published": "Thu, 03 Dec 2026 02:27:52 GMT",
+      "title": "Tungsten unwrought, bars/rods simply sintered, scrap (HS: 810191) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "source": "The Observatory of Economic Complexity",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTEMxLXoycUJQOFBnNXVRYXpXS1paM2ZET3I5QS1sNG1mWm1VQmxYcm9TeXo2My13XzhvX2NFcjN5SV9FSmVHTmdKLTMwOU1XdUpIaVVYOEYtRXhlMmVjSExjNGgtYkdQQ2Z0VFNubDZYLWlURWQ3S3NTRWNDR2hCV3dxckxsMC0z?oc=5"
     },
     {
       "published": "Wed, 09 Dec 2026 09:24:00 GMT",
@@ -564,13 +587,6 @@
       "source": "AZoMining",
       "stage": "midstream",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yNmo2SjRZY2wtczY5SDg0eDlLbGRSTVlpTDRQb24tWWtSVTZmUFlpSDVadDRBNFA3VGUwSEJRNnlLZDIzUEJNUHpaZ192RkJmQ3Vyc1VGR0FmckNH?oc=5"
-    },
-    {
-      "published": "Thu, 03 Dec 2026 02:27:52 GMT",
-      "title": "Tungsten unwrought, bars/rods simply sintered, scrap (HS: 810191) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
-      "source": "The Observatory of Economic Complexity",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTEMxLXoycUJQOFBnNXVRYXpXS1paM2ZET3I5QS1sNG1mWm1VQmxYcm9TeXo2My13XzhvX2NFcjN5SV9FSmVHTmdKLTMwOU1XdUpIaVVYOEYtRXhlMmVjSExjNGgtYkdQQ2Z0VFNubDZYLWlURWQ3S3NTRWNDR2hCV3dxckxsMC0z?oc=5"
     },
     {
       "published": "Fri, 04 Dec 2026 03:51:51 GMT",
@@ -587,11 +603,11 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUpyYmpvR0YtTGdzVjJqQlRJRnp1THdIZkh2bk1tS2dieXZHTHBZVWdRVk8tUXZwc1RxMUM0YUpqRW1XamVUZE14em5mQ3pkZWRQU1BlNmZTZnNSZWluaGxpQ2l1WGNoSTNYak5kMl9jRzBWQ2djVlppNGNINlNHNndWYjIwVUlhTmNRT0ZxUU4yX01GOFRrTE13?oc=5"
     },
     {
-      "published": "Mon, 30 Nov 2026 14:10:00 GMT",
-      "title": "Gunnison Copper teams up with Guardian Metal to explore copper-tungsten materials for defense 3D printing - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 07:54:58 GMT",
+      "title": "Tungsten West Completes First Hemerdon Tungsten Concentrate Shipment Under Five-Year Offtake Agreement - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
       "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3R0Wldic1Rab25aVzVja3NodDNMWC16ZmtONVFiT0JzX055ZnUzdjRycGFHWWZvSmhwNnBZLW15VVJJdlZZUUhkR0pCbHJwbDZfaTF2SWFnQm9rZTJQMkNfLVJDTEd4ZHIwT1dPaE9xLUZZSS00UHFKVklLUGxBblh5X0NWTVMzaXc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlRKUXdBU2dQOWljYUR3X1FoMWlxR2MzaS1xc3FQR0VtWHIwcGFvUXFQRC15eVN3TDEzam93VjNhNlZON3h0ZVhOV3lUYTdWTzRUM1BZejVLSUt4Z09Bb3FEZko4MHJtZnV6ZmJhNDl2eVZDZjEzdjhfaVhZVmlGSVNTa3AtcTFvLW5LSC1LSUI?oc=5"
     },
     {
       "published": "Thu, 03 Dec 2026 20:06:43 GMT",
@@ -601,18 +617,18 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDhCVHZndV8teF82d2RtR0RJNHJQVlVoZi1td1VnTkl5SlNJQm1YNjJDVG1Yc01JVTJhSll2RnVoSW1OQk56QzBDU1hzbWNWUFBfVFJmN0JkU2thWGU2LXVPekUzYUVZUW85ZllQczBKVU1xTkdNZWhLdXNsWXhJckVuVGlrMENiTEFKdXhIcjY2SGY0TEo1LXFCMHljMjJxcmRPbFUxRVl4VlF2Z2tGbUhPa1U?oc=5"
     },
     {
-      "published": "Tue, 08 Dec 2026 22:56:31 GMT",
-      "title": "Tungsten West Ships First Concentrate - E & MJ",
-      "source": "E & MJ",
+      "published": "Tue, 08 Dec 2026 13:46:09 GMT",
+      "title": "5E Advanced Materials to Discuss Searles Lake Tungsten Opportunity at AEMA 2026 Annual Meeting - The Des Moines Register",
+      "source": "The Des Moines Register",
       "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTkdZb3dIU1B1em4zX1hOUjBCTzJ1dXF4ZzBSWVY4Y3VsZEhoaWtVb0dMMnpMb3puVzkzdDVNZHlSZlRkSnE5UDBaU1lGNWhzT1dNS05yUkt1MGxXaVJacHdfUUdRT3dYVUh1M1puNGRYc0k0NGM4eWxfbjBBQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcGpBTnBBZ0FTNkFEVzZabGpCRzBseUZxZTNfbnhqUDdZWWJDWGc1VFVRY29UQnpTVHVGMGd3TUV1UERkMkRlZUlJT1NVSndDYlF2bFh0cU92YTRqMkIwek5UdW9nOHlsVS1qSmNzc3podVVVQVd4b3RVbWtmOUhYVFFzemFkYjlmbnRxRml0Wk42b0dYdlVCLVdCcVpyVlh6UTN5dDc4UW51a19VQXJrYTFkLXZQSUVzRzViQUxUUmpsdHo4QTVaWXJsa0dvNndXSXNKdmJtaFBrZXJqUVRDU0hQLWRfNUoyMGxBbg?oc=5"
     },
     {
-      "published": "Mon, 07 Dec 2026 07:54:58 GMT",
-      "title": "Tungsten West Completes First Hemerdon Tungsten Concentrate Shipment Under Five-Year Offtake Agreement - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlRKUXdBU2dQOWljYUR3X1FoMWlxR2MzaS1xc3FQR0VtWHIwcGFvUXFQRC15eVN3TDEzam93VjNhNlZON3h0ZVhOV3lUYTdWTzRUM1BZejVLSUt4Z09Bb3FEZko4MHJtZnV6ZmJhNDl2eVZDZjEzdjhfaVhZVmlGSVNTa3AtcTFvLW5LSC1LSUI?oc=5"
+      "published": "Mon, 07 Dec 2026 16:23:38 GMT",
+      "title": "US LiPF6 Prices Fall 6.59% in Late November as Weak Electrolyte Demand and Chinese Oversupply Pressure Offers - ChemAnalyst",
+      "source": "ChemAnalyst",
+      "stage": "LiPF6",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWxFTGFhbWF3Qmw5RXNxOW9wcXRGV3NZaUVaN180S3VXampobDVFQUs5VVRwUFhuQ2FzWkVaLXFEcUhVRjZ0SDdtQjduSk1VT3RpNnJFX2hlUDAxcG5YZVlXMUhrUTFmajVYWnhNV0otSmUxcE1EZjdNOEVMbHl2blRiUE5pREI4WXEtRHFicHBiOGM5V2lJcmV1a0l6OUl5ckpZbmQxc1BudG1nWFE?oc=5"
     },
     {
       "published": "Mon, 30 Nov 2026 08:35:18 GMT",
@@ -644,12 +660,12 @@
     }
   ],
   "equities": {
-    "as_of": "2026-12-09T11:41:55.572497+00:00",
+    "as_of": "2026-12-10T03:20:21.964949+00:00",
     "items": [
       {
         "ticker": "ALM",
-        "price": 7.25,
-        "change_pct": -11.36919315403423,
+        "price": 7.74,
+        "change_pct": -8.185053380782914,
         "currency": "USD",
         "exchange": "NCM",
         "name": "Almonty Industries",
@@ -657,8 +673,8 @@
       },
       {
         "ticker": "093370.KS",
-        "price": 9470.0,
-        "change_pct": 2.3783783783783763,
+        "price": 9590.0,
+        "change_pct": -2.5406504065040636,
         "currency": "KRW",
         "exchange": "KSC",
         "name": "후성",
@@ -666,8 +682,8 @@
       },
       {
         "ticker": "600549.SS",
-        "price": 33.23,
-        "change_pct": -5.676979846721542,
+        "price": 33.9,
+        "change_pct": 2.6029055690072633,
         "currency": "CNY",
         "exchange": "SHH",
         "name": "Xiamen Tungsten",
@@ -675,8 +691,8 @@
       },
       {
         "ticker": "002378.SZ",
-        "price": 15.66,
-        "change_pct": -4.628501827040199,
+        "price": 15.97,
+        "change_pct": 2.8332260141661347,
         "currency": "CNY",
         "exchange": "SHZ",
         "name": "Zhangyuan Tungsten",
@@ -684,8 +700,8 @@
       },
       {
         "ticker": "000657.SZ",
-        "price": 36.26,
-        "change_pct": -6.570471527956723,
+        "price": 37.52,
+        "change_pct": 3.7610619469026663,
         "currency": "CNY",
         "exchange": "SHZ",
         "name": "China Tungsten & Hightech",
@@ -693,8 +709,8 @@
       },
       {
         "ticker": "VMM.AX",
-        "price": 2.72,
-        "change_pct": -13.924050632911388,
+        "price": 2.62,
+        "change_pct": -18.125000000000004,
         "currency": "AUD",
         "exchange": "ASX",
         "name": "Viridis Mining and Minerals",
