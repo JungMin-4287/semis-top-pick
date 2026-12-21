@@ -1,6 +1,6 @@
 {
   "latest": {
-    "as_of": "2026-12-21T13:54:34.703779+08:00",
+    "as_of": "2026-12-21T23:47:15.148532+08:00",
     "source_date": "2026-12-20",
     "prices": {
       "concentrate": {
@@ -459,13 +459,6 @@
   ],
   "news": [
     {
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "title": "CME Group Announces World's First Trades of Tungsten Futures - CME Group",
-      "source": "CME Group",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHhLYXFaUTVNUk4zX0lKLWF1cWpYbE9QM1F0dmdVQm15ZkhKaEozMmU4b291WF9LNmxfbmpRN0k2Um9vNWpibEZFZllOd0t2UzZuQWZjVGNjSzhNX19UNW91UUE4SFVuUWpmZEV5YnVJQ3ZwZ0kxcDNBV2FLdkppUDNDT215XzRiTU0tbmlBZ3F6VktFZjl6UEIxOTVPVWs4dWpuQlE0R1ZrY1R0MkhjZVEwVnVPZw?oc=5"
-    },
-    {
       "published": "Fri, 11 Dec 2026 08:00:00 GMT",
       "title": "Tungsten markets navigate challenging times as 2026 ends; headwinds, tailwinds on the horizon: 2027 preview - Fastmarkets",
       "source": "Fastmarkets",
@@ -473,11 +466,11 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTRfdFE0bE9tcUNTVG56WG5UZWxnQkhFT0ZKVGFQQ2ZKQ0draXE1TWEyRmxtLUlQYjBhbVhNUkw0X0d0ODhfeFV5ZmU4TXAxMklMTHBJVlhBTmdiaE51M2RYRHJVYUd4SnVDUWhNOE5HRzVJUXN0cVhybE5WUm5JNzVvYW94MFBTeGFIWGE5MFJVSF9GbWVKQWpfWi1feVJtX1NQUkFvTFhVSW9WWTlyWnFucHpsdVBhNUZiN1lxaTc5Z2tsUE8yZ3VtRVM4WkNwM2tiNlZ3a3VsZw?oc=5"
     },
     {
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "title": "US firms seek African tungsten - Semafor",
-      "source": "Semafor",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "Rising Industrial Demand Tests Tungsten Supply Chains - CME Group",
+      "source": "CME Group",
       "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1reTFJbzIxZ2x3RHYwdXRFNlRlT2MzOHB5N0xicHF4SzVaNnNOVUtkeFVzZjRQWmpBTDBmVGg2eTJCRWc5TXhRWHJOZmQ5Y1hNSmJ0dkYxMi1kRnBwb2JsOFo1blBQdFR0MThRY2ZWTVBja1JOcHc3TXZvYklHUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1plMVNmN2NnM1ZPQXV3U3NlaTlmVl90TElUY1lWcTVKVFl1YkIzUmVJaDNXSmxGYVVfaGN6b2tSSC1JSmNBR2VFaTlqazRBWFRNdENjZmZ2anhQeWkwRFp1UkdBWFNRM3A2Rk16ZVBTVWdHeU5Mdl91VkIwRUQwQ2VGbEE2d0lZUEs4N0VWYng1T3prakx0NTFwMGpNOV90TVVQT193SkVZTzg?oc=5"
     },
     {
       "published": "Wed, 09 Dec 2026 20:29:15 GMT",
@@ -487,11 +480,18 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEdFdaZ3VxVDh1RkZvSHRUcGpDWkJTdDlmbWduTWNSdlhmdkxEblBObzFncmlMVkVVdzRzQnduc3NqQ1dSVWk1cVVsVU9lQ0ZuUmZsR0ZWWlgxTDVnd3dMSkNBdTA4dTduYkpjTWJZRmRUTXVaU1E?oc=5"
     },
     {
-      "published": "Fri, 11 Dec 2026 08:28:45 GMT",
-      "title": "Tungsten: The Global South’s Chance to Ease an AI Chokepoint - The China-Global South Project",
-      "source": "The China-Global South Project",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "Almonty Industries Inc. Commences Phase II Infrastructure Build-Out at Sangdong Tungsten Mine - Nasdaq",
+      "source": "Nasdaq",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEVBbDBGMENUcjRDc2ljZ1VrWm9pRVpYaUphV0Rqc2tObndDSUxpeFNGLUczazNydWxMY3NsbW1obUx3UVBjQ184LUNOSElLZ2lLd2tORXBacDhfVlZvRG9iT3JCNXREaW9JZ1pUWUVPU2xhc1FKT25TYmxYYVJTY194TS1sLTZ3cklNdS1CUFUxLUxNYTJITGlkejM5LXBCRzJRU3JlbnBmWHBndkw1WTQ1V3VrbGN0cE1CSVlR?oc=5"
+    },
+    {
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "US firms seek African tungsten - Semafor",
+      "source": "Semafor",
       "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGJici14cDh0blFxdklLY1BHNW04V1U0ZVF5SUtoU1BMdFk1M21SQzhZSXBkZEJXZGg4VHZBSkNuVVpMM0czellpb0F2WUJCQWpaVV9oUFNteEpHUEFEOVZxa2JsRnpZc2dSYXJIX3JYWFQ5dU1xVUg0QmltdUtkZ18xWkthcXJKUjgxU2xlZms?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1reTFJbzIxZ2x3RHYwdXRFNlRlT2MzOHB5N0xicHF4SzVaNnNOVUtkeFVzZjRQWmpBTDBmVGg2eTJCRWc5TXhRWHJOZmQ5Y1hNSmJ0dkYxMi1kRnBwb2JsOFo1blBQdFR0MThRY2ZWTVBja1JOcHc3TXZvYklHUQ?oc=5"
     },
     {
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -501,18 +501,11 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcTB4S1ktVHE4ZEE0V29TZG43YkdOeVl3cmt2cU9XWnVNRm8tMnE4VmZ6S3o1VGVrMEVMdDJGTWRNckxMX1FlSnk0TkxTYS1TUTd3eFV4N19XZXdsX0FtS0hPOEJtMmd0MGtzQ1lHSjQxNmUtQXlmNkJHRFVBSjVMRkNjUjI2bHRnNEhzeTdVa3VvMTQwNWdWLXVMckFSYkcy?oc=5"
     },
     {
-      "published": "Tue, 15 Dec 2026 11:38:29 GMT",
-      "title": "The cost of darts has shot up. Blame the global arms race - The Athletic - The New York Times",
-      "source": "The New York Times",
+      "published": "Fri, 11 Dec 2026 08:28:45 GMT",
+      "title": "Tungsten: The Global South’s Chance to Ease an AI Chokepoint - The China-Global South Project",
+      "source": "The China-Global South Project",
       "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmduTHZ1ZEhEcVM5cTUwMXpZNU9NYldNY1g1bHRxVHFlbE1zWFlEdDVUeWp2Y3IxanhqakFMclQ5Qk1sc0RPYWh3QlNmazUyMjdRbEotX1hpWE53NUp3Y1VOdWN3a19tWjc1MUItQ1BZZmNOTnYwcE9rRGppNnNaMnFtNnY4aTh1Yk5qMWszVFVsekE?oc=5"
-    },
-    {
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "title": "Almonty Industries Inc. Commences Phase II Infrastructure Build-Out at Sangdong Tungsten Mine - Nasdaq",
-      "source": "Nasdaq",
-      "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEVBbDBGMENUcjRDc2ljZ1VrWm9pRVpYaUphV0Rqc2tObndDSUxpeFNGLUczazNydWxMY3NsbW1obUx3UVBjQ184LUNOSElLZ2lLd2tORXBacDhfVlZvRG9iT3JCNXREaW9JZ1pUWUVPU2xhc1FKT25TYmxYYVJTY194TS1sLTZ3cklNdS1CUFUxLUxNYTJITGlkejM5LXBCRzJRU3JlbnBmWHBndkw1WTQ1V3VrbGN0cE1CSVlR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGJici14cDh0blFxdklLY1BHNW04V1U0ZVF5SUtoU1BMdFk1M21SQzhZSXBkZEJXZGg4VHZBSkNuVVpMM0czellpb0F2WUJCQWpaVV9oUFNteEpHUEFEOVZxa2JsRnpZc2dSYXJIX3JYWFQ5dU1xVUg0QmltdUtkZ18xWkthcXJKUjgxU2xlZms?oc=5"
     },
     {
       "published": "Wed, 16 Dec 2026 16:44:19 GMT",
@@ -529,6 +522,13 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0FCQi0xanpTcERKOE1Zb2diWnFvLW91aWI1MWlwemVtYnhINHp2QlEtX0V0ODFKLVViUTd6VG5SWmQzZU96R0Q2VzR1YTZEc2dfTzFLdk80UlF1WDd4WEZxZUpkWFhESWxfNHJaLU8xOWZjT041MWtLX29LZGdUdU5YX3IzNEU?oc=5"
     },
     {
+      "published": "Tue, 15 Dec 2026 11:38:29 GMT",
+      "title": "The cost of darts has shot up. Blame the global arms race - The Athletic - The New York Times",
+      "source": "The New York Times",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmduTHZ1ZEhEcVM5cTUwMXpZNU9NYldNY1g1bHRxVHFlbE1zWFlEdDVUeWp2Y3IxanhqakFMclQ5Qk1sc0RPYWh3QlNmazUyMjdRbEotX1hpWE53NUp3Y1VOdWN3a19tWjc1MUItQ1BZZmNOTnYwcE9rRGppNnNaMnFtNnY4aTh1Yk5qMWszVFVsekE?oc=5"
+    },
+    {
       "published": "Wed, 16 Dec 2026 11:03:00 GMT",
       "title": "Tungsten Mining Market: Can Investments Secure Supply for Europe's and America's Industrial Markets? - AZoMining",
       "source": "AZoMining",
@@ -536,25 +536,18 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0cVdqZHBPQ2dQckJBY1VCWHNtR0JxRkxqbTRIMUpzRFZBZGNEWkdZTTRuMnhNM1NHVFFHZW1jMWp2WjlfaDZBdTVtWHBoMmhoU3ZZU3hXUV9Yd05sbS1tcjh0Zw?oc=5"
     },
     {
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "title": "Rising Industrial Demand Tests Tungsten Supply Chains - Seeking Alpha",
-      "source": "Seeking Alpha",
+      "published": "Mon, 21 Dec 2026 01:56:00 GMT",
+      "title": "Almonty’s South Korean Tungsten Plant Surpasses 55% of Capacity - Bloomberg.com",
+      "source": "Bloomberg.com",
       "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUpTSXltOW1IdTNaUzBBRzZiTzlpZUV4WE5iYlUxZWdJTTNpVzhyV05iSmI4MVVDRVVTY1hQUG5uRWJkOG8zRHZRNmJNMDlfQzdKYTNpR1EtYnk0VHNPMG9Bb21vZG53QnlQRDBHV2dCbzFfR1dRZnRLbE5MY3l5Um9IbXhzSjg5TC0xQTBNUzlkbDdadEdzMFhR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZE1EVnJReXFKcHNEQWpMNG9Ed2d6eGc4bS1ibk5qU3I3NjExSFJDOXJUYjhXLTRTaEV2MjJoaXFrWS02Y21SaGxiM19JVVVidHlWYVU2VVhybUNfNzFacVRzVVhYbHhLc05rSVlQbF9XYkF3RV9Qc0NyVUdLSHoxUWdncDdyeEhDanNxX1I1RXpjQUxjTmdtUWJ0Wk96T3J3dFlVQ1hCM0xua1BiUWJwWWwyOA?oc=5"
     },
     {
-      "published": "Wed, 09 Dec 2026 07:51:00 GMT",
-      "title": "Japan's JX Advanced Metals to invest in Rwandan tungsten miner - Nikkei Asia",
-      "source": "Nikkei Asia",
+      "published": "Mon, 21 Dec 2026 15:46:21 GMT",
+      "title": "Western Tungsten Premium Moves Non-Chinese Miners’ Best Bid Away From China - Crux Investor",
+      "source": "Crux Investor",
       "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTgzaFNSV2prVHlMMzF5SzRjRnRWZlI3eUU3bklaNnZZNXlZbVMyN3MzclkyTnlaNThkMllESWIzekpCQTNfVzNJbWE4RTBqLTdyMTg3V21mZjcyZzJ0RGZEdDNEMUJJMTJVLWZ1UEpnTzN0b3dhSTlqaS1VOGxxSDk1RVlfNlJVNGstLUwzekRBaGVJWERlRmhsQjN1bTJKbzQzV181MTFHd2NJTEo0?oc=5"
-    },
-    {
-      "published": "Tue, 15 Dec 2026 21:28:45 GMT",
-      "title": "Tungco invests $33 million in Kentucky tungsten recycling expansion - Mining.com",
-      "source": "Mining.com",
-      "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRTlZNVNtYkR1aE8yMEFzRFlQb2FWdlVOcnp4Nnk3NmZ5dTFRaVdvb0NRNDQzcHVZbGlVaUJXbTlmOU5uZENWVFV4Y3Q4cU4xWGx6QmJ2QVdrYlZOc1ZTUHVFalFSRFpLVjVWN0NBSXVBVTFySU9XSllsYjJ6SndQcjhKRjNKRm5sSEVFcWFKQ3FtN3A1VDVN?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTZhc2hqakNqakVfa3lEQ2JrUjZqZmJSbTB6R1N0VUl6d05aSGhITzdPbGo2blFNbjR2Sm5La0s4LUd4OVVHczVWR3otQkdzNDBaWmVJZzdnRzJYV0xjMmxkUXdKd2JqcU9VcTNhTVhXLTJuaVpCVGwzS253LUg5aVZweWl2c3lid0kwYkdVU2ZEbHRNVk9fV24tQXR1MFlkWmpBWUNISG1WVDhxbWc?oc=5"
     },
     {
       "published": "Fri, 11 Dec 2026 08:00:00 GMT",
@@ -564,18 +557,18 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbTR1eEd1TlJVeFNDLTRrTUxTbXVTdDZRR0h3TFUwajBSTVN4QmxqSk4zM0hYbUo0bU1lT0xzRWFLaDJncEt5d1Z2YmNvelpkdkU4WW5JMjhZZ25xM3BRc2xGaHZTcmJGbG5Bd3dqYW8xTUNGdExieE84cGllZmMxbk1tREY4UUxWX1I5d3FHSkozTFFxSkFRZXlic09ZQlU?oc=5"
     },
     {
-      "published": "Fri, 18 Dec 2026 22:39:30 GMT",
-      "title": "Tungsten Futures - CME Group",
-      "source": "CME Group",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLU9PT1o3dlNvZGNBc0IyTDZTR2xJYV9JbDJ5R3lDb0YzczhhN1FwVV81ODNxWmRPNlJYek9ESkRFd1NDb3ZwQzNwV2ctQnVLU2dpY0hYemsybkVxMEdSR1FaOGtmVEZZOGNGNE95Ulg4SWpiUE1JcGRTd2Fid3VPMXlzbTNEc0FGT3VWdHlGY0Y5aUg0U04zOXh5czh5X25wQm5PQTlFU0tEaVZ1?oc=5"
-    },
-    {
       "published": "Tue, 08 Dec 2026 08:00:00 GMT",
       "title": "First trades take place under CME Group tungsten futures contract - Fastmarkets",
       "source": "Fastmarkets",
       "stage": "materials",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblJIMDI2RUs4aWE0TDd0V25lUGZvOTAxdnBKZE1WWHNKNWxGTGJoVnZ2VkUtcnE2M0o0cWFCX0NEYlVZWEpUa1M3YkR3X0VlMnFKU3dnQi1IdWNJaXNtUWItWlZYU2RNc2pWZzFWXy1ZWm1mY09CN09rTHVvZWhFTTRfYjQ3Q0M2d0ZQaElneV9YcFh2Y0xBVW5HOV81ZW0wR0lyS1Rn?oc=5"
+    },
+    {
+      "published": "Mon, 21 Dec 2026 12:49:00 GMT",
+      "title": "Almonty Commences Phase II Infrastructure Build-Out at Sangdong Tungsten Mine, with Expansion Expected to Nearly Double Throughput Capacity - Nasdaq",
+      "source": "Nasdaq",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTdROEN2d0tVT0drRHBUdmV1WDJXaXc3M21hZHgwVFZzX1p5NGdYSlhOQmF5WFByTm9kdVNwek5TaFlKUlFVRHlvY1dKRm50Qm80bnYyWE84SmUzSkU1d18zTjNhMXl6bHNoMUpwakJLdlBLOWFGWTFCSnNJLUV4bGFReWdheWRKaGRiMXpGZVpKTHkydVJURzhpdXpyVWpoQy12OHk2U3R4aG5nQnRhZUMyc2pKdjg?oc=5"
     },
     {
       "published": "Fri, 18 Dec 2026 13:09:45 GMT",
@@ -585,11 +578,11 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS3FPdGV1MUFZUzBSeFJMRy1LMzBlX3M4WC1ha3dyZndKTjFITTQzaXFhcHIwTEdyT3hHZmpJRENhMGxYbzJmVU9KYS1nOTRlMDEtYktZR0ZQVUdFekNDLUVwbWUtb0lHMnM5R1dpY1c5OFA1ZmY2QUljNXBOcUwya043cVFocVpLWF8yRXByQkNfYUJRWDRiR3JiTmc4bzFZTFd1WG5fTzNGMDJxbmVkWGhYeFNvRVdVWGg1b2pLYm9hb1BjWlhYajJVTzBwMTNWSkZxMjhB?oc=5"
     },
     {
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "title": "US toolmaker Kennametal to buy tungsten from Uganda - Mining.com",
-      "source": "Mining.com",
-      "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNnBzZm1SMnV2TVl2dUxrcGVjSmQwUnNveWUyRDV5a0tSRXdvVjhvSjcxaGFlcmV6ODF2eEZJc285TXdEZkpGRFBGZldkN3pHSzVOellzUk5rVEs1VmgyN1l1S3J4bjFvbE4tZDZJNDVRb1BfOEZaZ0JfTGJqdUVMcDVJLXlXUQ?oc=5"
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "$1.5 Million Project Targets Sovereign Australian Tungsten Powder Supply - AZoMining",
+      "source": "AZoMining",
+      "stage": "midstream",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yNmo2SjRZY2wtczY5SDg0eDlLbGRSTVlpTDRQb24tWWtSVTZmUFlpSDVadDRBNFA3VGUwSEJRNnlLZDIzUEJNUHpaZ192RkJmQ3Vyc1VGR0FmckNH?oc=5"
     },
     {
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -599,23 +592,51 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWEdEVjNEWDVlTVgyT0FsaTd5cTJ2T0hGTFBycjBRcVJIQnNUOG1JWXoyb0dBSzJJM1VUUGVoZ3RwTVVreU9BT0lrYWlOMjFFS3k4dGFhZmlYaGFDQXBGeTdkQWdlZEgtNmtUVDBqOFZzekdUazk3eG1kWUxzWk5lamVmbVNsbVprVnNHcTE0ZTF3ek5WSlE3RW9iY25sUVRzRTU5aFVOQmh0SWtiaUlUa1VoLThRMi1ZckdV?oc=5"
     },
     {
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "title": "$1.5 Million Project Targets Sovereign Australian Tungsten Powder Supply - AZoMining",
-      "source": "AZoMining",
-      "stage": "midstream",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yNmo2SjRZY2wtczY5SDg0eDlLbGRSTVlpTDRQb24tWWtSVTZmUFlpSDVadDRBNFA3VGUwSEJRNnlLZDIzUEJNUHpaZ192RkJmQ3Vyc1VGR0FmckNH?oc=5"
+      "published": "Mon, 21 Dec 2026 14:36:19 GMT",
+      "title": "Almonty jumps as South Korean tungsten plant achieves continuous 24/7 operation (ALM:NASDAQ) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWhCaFlXZ1RPdnpjR2NmaVdSdUxObDgyelpTZDkxb2RDejJBdGk3a3NHVWhsajBiWVVVcTdBZVpOckpHajlQZ21GaHk4bldtd2hYaWFUY3o1bE5ZYXUwMUpRc0dWNTVCUEFrcHRqVjFidEZISFBhTWUtcDFjMHB2NmxiN1VzcU1EZkV2YWRaQzAzRmxGTHRnN2VTd0J5Wk5nYlpjY25NMDlvaVNHQnctUFlUTndsUzBn?oc=5"
     },
     {
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "title": "Almonty kicks off expansion to nearly double Sangdong tungsten mine capacity - Mining.com",
+      "published": "Tue, 15 Dec 2026 21:28:45 GMT",
+      "title": "Tungco invests $33 million in Kentucky tungsten recycling expansion - Mining.com",
       "source": "Mining.com",
       "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT01ZU0dyZlBtWjNxOU5TSE4xQnNwVzJpR3VhaE1XdTlvS0ZBMFVBYkVQRXdZZ1h1M1RzbHJadEVuVkRtU2hwcGF1U3hkUzRtWnpHdXlhVkxXU3JqX2FFVDZ5a3JTM3JmNE44UkFaT2VaVXQ0aklncXAyZU9zejdlVzB5aGJGNW16bzdiMEVYTEhYS0tuWGZPaFNlNU9SbTRQQUE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRTlZNVNtYkR1aE8yMEFzRFlQb2FWdlVOcnp4Nnk3NmZ5dTFRaVdvb0NRNDQzcHVZbGlVaUJXbTlmOU5uZENWVFV4Y3Q4cU4xWGx6QmJ2QVdrYlZOc1ZTUHVFalFSRFpLVjVWN0NBSXVBVTFySU9XSllsYjJ6SndQcjhKRjNKRm5sSEVFcWFKQ3FtN3A1VDVN?oc=5"
+    },
+    {
+      "published": "Tue, 15 Dec 2026 11:59:00 GMT",
+      "title": "Inside Sangdong: How Almonty Brought a Dormant Tungsten Mine Back to Life - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTJJTS1jUEQtN2JmTk1TQVFKanJiQ3otdGFDTURXOXYtdXhmNGIxOUNKS1JMQ3JaUDc3ZlVmbmo3eHB5Qzhjam5adlFFUTI3WTNjbnJZUE9CbTZQM3FmY0pqUlkzTXhTNThGYTNESjM4TU5nTWlSbG5FSGM5a0h6cS1Qc09PSnJpcWpLSHlqdy02U1pNMldmcV80VXgtV1hTel8tV1pPT2J5NFB6OXc?oc=5"
     },
     {
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "title": "US Firms Plan Tungsten Mines in Uganda, Rwanda as Demand Grows - Bloomberg",
-      "source": "Bloomberg",
+      "title": "Kennametal Signs Long-Term Tungsten Supply Agreement With Uganda-Based KI3R Minerals - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGtQNlJoUk9LVHFEeU9sVnZoYUQ3Yi1Welh5RGtUZ1N2VFVmSUNPQ1Nqc0xmaVdlWExEZnowdm51X2dzemZZZ2FrS2dSX2dZRENGNFF4VzE5UEtvREdlN1dJRmgzb0R3UDhvM2hNSndRbk5Bc2ZwR3lqa2FDRjh1SFJUNlkzQmFvQ0lJaTdmaWhBWGZ5NHFGbTNYTjBJZGxEVWJ1Q1BPQy0?oc=5"
+    },
+    {
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "title": "US toolmaker Kennametal to buy tungsten from Uganda - Mining.com",
+      "source": "Mining.com",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNnBzZm1SMnV2TVl2dUxrcGVjSmQwUnNveWUyRDV5a0tSRXdvVjhvSjcxaGFlcmV6ODF2eEZJc285TXdEZkpGRFBGZldkN3pHSzVOellzUk5rVEs1VmgyN1l1S3J4bjFvbE4tZDZJNDVRb1BfOEZaZ0JfTGJqdUVMcDVJLXlXUQ?oc=5"
+    },
+    {
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "Almonty Industries begins Phase II build‑out at Sangdong tungsten mine in South Korea - Mugglehead Investment Magazine",
+      "source": "Mugglehead Investment Magazine",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NT1lpMEtWNHp5ZU1KdmFRTThhTjI3RGRJbk9UcTRscXczUVJxTW5XVFhNc2RGWnI0dnMzcXpoRFZCdU0zcmgzbERwM0ZwdU9OYTdDb3pDV09qVWtsNGhZbDUyYWZrX0VUeGZVbWVLZ2xrSlRNSVRVU1pn?oc=5"
+    },
+    {
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "title": "US Firms Plan Tungsten Mines in Uganda, Rwanda as Demand Grows - Bloomberg.com",
+      "source": "Bloomberg.com",
       "stage": "mine/concentrate",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPamFidUw1dEgyMlR6MS1sVDh6T3hJLUFFZDN5LW5hM0VQeHdKR1NDZjZ2dW1VVDJfeTVpYWl5OE9HLWlRX0ZqWFZfV05veGJySFFEdFlaNEpaOXF1S0ozUHdxWEI5bUllNDhiT3FyUnVHY1JNUTRGWTNRX25XUG41U3oyRGJ5d1V1V3FyQUZoRXBhdXM1M3VCSGRWWUp3c2pSdFJnMXBGd1ZqcFo2UkNZX3dB?oc=5"
     },
@@ -627,18 +648,18 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1A2TGxWeE5ET1RVUmZ1Q3ZKeWpSaThuVFU2RlpfY29SdU1Zc2cxdnF5cUhLbHdjMS01ek9rMzdpdDJxdHhOM0lpSV85ekw0LTA0a1VOcy1BZTBDeDc3Y05ubl9RYVpXLWQ2YU43Ym5tdS0xVnNiSTlxOFlnMnBVRjdCTF9UQzZHUzhKMjJNUUtsVHFqUDczR2R4UmpnVjFVUlVUUVg5ODFDWW5sTzBTaXJiNnBGbzRyd05Qcw?oc=5"
     },
     {
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "title": "Kennametal Signs Long-Term Tungsten Supply Agreement With Uganda-Based KI3R Minerals - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "published": "Wed, 09 Dec 2026 07:51:00 GMT",
+      "title": "Japan's JX Advanced Metals to invest in Rwandan tungsten miner - Nikkei Asia",
+      "source": "Nikkei Asia",
       "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGtQNlJoUk9LVHFEeU9sVnZoYUQ3Yi1Welh5RGtUZ1N2VFVmSUNPQ1Nqc0xmaVdlWExEZnowdm51X2dzemZZZ2FrS2dSX2dZRENGNFF4VzE5UEtvREdlN1dJRmgzb0R3UDhvM2hNSndRbk5Bc2ZwR3lqa2FDRjh1SFJUNlkzQmFvQ0lJaTdmaWhBWGZ5NHFGbTNYTjBJZGxEVWJ1Q1BPQy0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTgzaFNSV2prVHlMMzF5SzRjRnRWZlI3eUU3bklaNnZZNXlZbVMyN3MzclkyTnlaNThkMllESWIzekpCQTNfVzNJbWE4RTBqLTdyMTg3V21mZjcyZzJ0RGZEdDNEMUJJMTJVLWZ1UEpnTzN0b3dhSTlqaS1VOGxxSDk1RVlfNlJVNGstLUwzekRBaGVJWERlRmhsQjN1bTJKbzQzV181MTFHd2NJTEo0?oc=5"
     },
     {
       "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "title": "Kennametal signs Uganda tungsten supply deal - The Northern Miner",
-      "source": "The Northern Miner",
+      "title": "Almonty kicks off expansion to nearly double Sangdong tungsten mine capacity - Mining.com",
+      "source": "Mining.com",
       "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXJVbHlHUk5MZ2N0TjB0S1lyaS1xNEJScFlhRWhTRmRFWlgyMk5sQzcwbFJJSjlmdXRDcWNuQ3NwTDJabHRSbkRSNGx2WXEyM1EzcjY1d01WZG93bldONzJuTnpYaEhxWVI4SUhTcktHTjc2UVYzWTJZVldQcTMzR2ZYUXVYMkNCNTBvNjNmTHNuenNfOWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT01ZU0dyZlBtWjNxOU5TSE4xQnNwVzJpR3VhaE1XdTlvS0ZBMFVBYkVQRXdZZ1h1M1RzbHJadEVuVkRtU2hwcGF1U3hkUzRtWnpHdXlhVkxXU3JqX2FFVDZ5a3JTM3JmNE44UkFaT2VaVXQ0aklncXAyZU9zejdlVzB5aGJGNW16bzdiMEVYTEhYS0tuWGZPaFNlNU9SbTRQQUE?oc=5"
     },
     {
       "published": "Tue, 15 Dec 2026 11:32:00 GMT",
@@ -646,27 +667,6 @@
       "source": "CNBC",
       "stage": "materials",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFZJc1VyN2ZRRDZXS3RqNVZ4Zi1id3dVS2RjdXhUbktMdlh2UzhSYWY5amtrZ2E2T19Vc2FleU5saFhnNE9kWkZYUHNWRC1QcTFjNmJwY3hLZUpyTmlWZ3FGWWZLNmhaQ1ZhUE1vWDV2Y0xLRXFQdTVrNGdUM3hHREQyUWpuaDhDSFAwd0RJSEhXV3A3UVNiYm5NLXpkM1RuM3ZCX2gzUm4yRkpJRG0ybE5OLUNoRmJRTHRV?oc=5"
-    },
-    {
-      "published": "Tue, 15 Dec 2026 21:44:59 GMT",
-      "title": "Kennametal to source Ugandan tungsten - Pennsylvania Business Report -",
-      "source": "Pennsylvania Business Report -",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWHFCMGRSRmVvQXVXSS1JUmxJWnRFN2ZSc3BvRTF3M19IN1llXzg4MEdqODFMeFNuN2l5azdkUnU1WGdpSnJNM3lJQlI4QW9JaS1CeUZsR1ZmaW5rTFhwZl82bU1BUWlmcC1FLUFHWFl5bGExVmRWRU1KTGhBN1FIMg?oc=5"
-    },
-    {
-      "published": "Tue, 08 Dec 2026 13:46:09 GMT",
-      "title": "5E Advanced Materials to Discuss Searles Lake Tungsten Opportunity at AEMA 2026 Annual Meeting - The Des Moines Register",
-      "source": "The Des Moines Register",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcGpBTnBBZ0FTNkFEVzZabGpCRzBseUZxZTNfbnhqUDdZWWJDWGc1VFVRY29UQnpTVHVGMGd3TUV1UERkMkRlZUlJT1NVSndDYlF2bFh0cU92YTRqMkIwek5UdW9nOHlsVS1qSmNzc3podVVVQVd4b3RVbWtmOUhYVFFzemFkYjlmbnRxRml0Wk42b0dYdlVCLVdCcVpyVlh6UTN5dDc4UW51a19VQXJrYTFkLXZQSUVzRzViQUxUUmpsdHo4QTVaWXJsa0dvNndXSXNKdmJtaFBrZXJqUVRDU0hQLWRfNUoyMGxBbg?oc=5"
-    },
-    {
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "title": "News Digest: Foreign Media on Kazakhstan’s Tungsten Potential, Energy Security and More - The Astana Times",
-      "source": "The Astana Times",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmRWTVFRall4WHBfRWVqdmpOM2Y0ZHJhNUFmTVFzM21WcjdkZkZYVTVvdDlFaV9LVHQ3THl0QzAzbzI3SGVtMHFldnNJeEhWdnJDbF9RUmxsSURTLWdnWmw4U2huSTcySVQ4anpMQXJfZkp3cE1zZzIzcGJ3SHlzNVpCZW9abG5Na2JjQmdzSkJkVzdNVHpSRnBBWmdGZlV0SWd3aW9ONEMtTGp1TGxVMmtKVkZZbG81?oc=5"
     },
     {
       "published": "Mon, 14 Dec 2026 19:20:40 GMT",
@@ -690,6 +690,13 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGpvX2J1Z0Rqa1d2WUdxNjcwYWJ1aHlrRTZBX2dlRFByazhIOXdubERHQmdMRkUxZGMxQjlhZ3UzWVJoNXo0NHVEa1NpRktqVlBkMzNNbXFJTjhJNUJFTnlTWFBtOVlwS0FQVjgzVTVlUG9HOFpadFVqbUEtSEYyV0VzbFZ2cFlrdjl3TThINDk3R0oxSVpUeUxFcHR6VlVnWEhDaFB3MUcxOGRQ?oc=5"
     },
     {
+      "published": "Mon, 21 Dec 2026 09:45:00 GMT",
+      "title": "SMM Analysis | LiPF6 exports up about 40.2% MoM in November 2026 - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "stage": "LiPF6",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjBVS3BVdjBQaUVxZ05ZcHItbE9ybVNWczN1MVlGZjA0cERZSkFBY0tmNG45cFdIMnNRQjFwWTdvRmNvc3lCcENxeHlfODA4OHZFekFjcm1LMXNhMWRTZXpMOXVKOFg2YWhwT3o1cEpoZ2k1bU5ubm9ralBJMHBLaWJJUWtDS0dISTQxV005dlEyUG05bWxRSW1Td2JpQjNLaWVaQjBTVmpLRmoxN0U0VGQ5MU1vTndkLWZwOXNHSXJ5WHZPWl9ITzdrczZTUDBZ?oc=5"
+    },
+    {
       "published": "Thu, 10 Dec 2026 08:00:00 GMT",
       "title": "News - WBRZ",
       "source": "WBRZ",
@@ -711,8 +718,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04alBQaVVFUEZmMXVJY0pEQUttUnRYNnVQQW9jSHpwOE56RDFlSlVyNy1EODA5S3ZrMXkyc2FhalRNTTlGaWNkX0lKbzdTbnpvZXJSZXZ2UlZrSUpMOWNuOXhJcE53THc?oc=5"
     },
     {
+      "published": "Mon, 21 Dec 2026 09:33:00 GMT",
+      "title": "[SMM Analysis] LiPF6 Exports Increase About 40.2% MoM in November 2026 - Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "stage": "LiPF6",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaWlCOFJjVmRvSmozVlhPeHFSY1NHazIwanR2TzJwRmZ1Mm9DdlFrVFNiU3N4OEd4dXlHcUE0YmNCdkUybGVOVGZSNkoxQkh2MGhZMVpWVGhRN0NtT2VjM1lFalhRMXJpbzBaNmV1VFo5S1M5dzlEWEZTSlBhdkZzOU9RQ0NUNDNsZ0JKeWFHMnZpY1R1OGs2QURoZ2RxanU4RmpqaUUtcU5Pdkd5S1g2NmxNRF9pN3V6MTlFNjFhOE51ellYc09OQUpHRnd0cldBME1oT1BoUE8?oc=5"
+    },
+    {
       "published": "Fri, 18 Dec 2026 20:43:40 GMT",
-      "title": "Orbia Breaks Ground on $400M St. Gabriel Plant, North America's First of Its Kind - Hoodline",
+      "title": "Orbia Breaks Ground on $400M St. Gabriel Battery Plant - Hoodline",
       "source": "Hoodline",
       "stage": "materials",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUFlTUhhZkRYa2I1SGw0OHN3V3U1WWFQUGU3bG9Wd0Z4MllqdnBncFBid0R0cWRnYkxEOHRQQjgwbnlTU3RCZHJxeGY4bVpibEI0MDZJUXR5RG1tWmQ3YjA5NU4wVG1pUVVPM2pTM2RpWUhYV3NmTjVUVnpPS1RqTTJ5VXVuQ2hvOENDOXhvVjlqM05tZUczRmMxQWtSS3lVdXl3QjJTNl9mSHdk?oc=5"
@@ -726,12 +740,12 @@
     }
   ],
   "equities": {
-    "as_of": "2026-12-21T05:54:32.760680+00:00",
+    "as_of": "2026-12-21T15:47:14.230346+00:00",
     "items": [
       {
         "ticker": "ALM",
-        "price": 7.9,
-        "change_pct": 9.570041608876556,
+        "price": 8.255,
+        "change_pct": 10.508701472556915,
         "currency": "USD",
         "exchange": "NCM",
         "name": "Almonty Industries",
@@ -739,8 +753,8 @@
       },
       {
         "ticker": "093370.KS",
-        "price": 9610.0,
-        "change_pct": 2.5613660618996725,
+        "price": 9600.0,
+        "change_pct": 2.45464247598719,
         "currency": "KRW",
         "exchange": "KSC",
         "name": "후성",
@@ -748,8 +762,8 @@
       },
       {
         "ticker": "600549.SS",
-        "price": 34.77,
-        "change_pct": 4.539987973541804,
+        "price": 34.82,
+        "change_pct": 4.690318701142515,
         "currency": "CNY",
         "exchange": "SHH",
         "name": "Xiamen Tungsten",
@@ -757,8 +771,8 @@
       },
       {
         "ticker": "002378.SZ",
-        "price": 16.02,
-        "change_pct": 2.7581783194355447,
+        "price": 16.05,
+        "change_pct": 2.950609364977552,
         "currency": "CNY",
         "exchange": "SHZ",
         "name": "Zhangyuan Tungsten",
@@ -766,8 +780,8 @@
       },
       {
         "ticker": "000657.SZ",
-        "price": 36.65,
-        "change_pct": 2.1460423634336534,
+        "price": 36.76,
+        "change_pct": 2.4526198439241753,
         "currency": "CNY",
         "exchange": "SHZ",
         "name": "China Tungsten & Hightech",
