@@ -1,6 +1,6 @@
 {
   "latest": {
-    "as_of": "2026-12-26T14:14:12.597363+08:00",
+    "as_of": "2026-12-26T21:26:50.869593+08:00",
     "source_date": "2026-12-26",
     "prices": {
       "concentrate": {
@@ -598,7 +598,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1A2TGxWeE5ET1RVUmZ1Q3ZKeWpSaThuVFU2RlpfY29SdU1Zc2cxdnF5cUhLbHdjMS01ek9rMzdpdDJxdHhOM0lpSV85ekw0LTA0a1VOcy1BZTBDeDc3Y05ubl9RYVpXLWQ2YU43Ym5tdS0xVnNiSTlxOFlnMnBVRjdCTF9UQzZHUzhKMjJNUUtsVHFqUDczR2R4UmpnVjFVUlVUUVg5ODFDWW5sTzBTaXJiNnBGbzRyd05Qcw?oc=5"
     },
     {
-      "published": "Fri, 18 Dec 2026 13:09:45 GMT",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
       "title": "InvestorCoffee (12.18.2026): Micron Cites U.S. Export Controls and Tungsten Gains 28.68% Year Over Year - InvestorNews",
       "source": "InvestorNews",
       "stage": "policy",
@@ -725,7 +725,7 @@
     }
   ],
   "equities": {
-    "as_of": "2026-12-26T06:14:11.819823+00:00",
+    "as_of": "2026-12-26T13:26:49.890028+00:00",
     "items": [
       {
         "ticker": "ALM",
