@@ -1,7 +1,7 @@
 {
   "latest": {
-    "as_of": "2026-12-26T02:50:25.251670+08:00",
-    "source_date": "2026-12-24",
+    "as_of": "2026-12-26T14:14:12.597363+08:00",
+    "source_date": "2026-12-26",
     "prices": {
       "concentrate": {
         "value": 379000,
@@ -453,6 +453,15 @@
       "wc_powder": 830,
       "wf6_5n": 1801.0,
       "note": "auto collector"
+    },
+    {
+      "date": "2026-12-26",
+      "concentrate": 379000,
+      "apt": 565000,
+      "w_powder": 870,
+      "wc_powder": 830,
+      "wf6_5n": 1801.0,
+      "note": "auto collector"
     }
   ],
   "events": [
@@ -484,7 +493,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejNEYVRuWGF2dXV0RXZzdFU2QmpwSThVaW1NT0hwZHo2X2ZDazVnRUg4TGhLaXZ0MVhzbHJhblNaV1AyOVBfNWw1U3hhUzVzNTlyRU5SR3NLNWdhS2ZvRm5xeDZnOW9zRUFyaEh1Z2NSU3NZOWhsek52RzhtQmZmUUxoU0ZyUQ?oc=5"
     },
     {
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "published": "Thu, 24 Dec 2026 00:02:02 GMT",
       "title": "Tungsten APT Rotterdam/Baltimore (Fastmarkets) - CME Group",
       "source": "CME Group",
       "stage": "APT",
@@ -506,7 +515,7 @@
     },
     {
       "published": "Wed, 23 Dec 2026 23:43:43 GMT",
-      "title": "Tungsten Ore (HS: 2611) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "title": "Tungsten Ore (HS: 2611) Product Trade, Exporters and Importers | The Observatory of Economic Complexity - The Observatory of Economic Complexity",
       "source": "The Observatory of Economic Complexity",
       "stage": "materials",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10eTJ1cVpaa2RfUWhKc1d0UDNvOUNzM3ZaRlJjMVdyQW94TnJPTFg3UE9FX293WGQyR1d0Z2lRbklqRXZqWDVKQ3VTZmZjOHpFVjl6TXFPcw?oc=5"
@@ -701,13 +710,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04alBQaVVFUEZmMXVJY0pEQUttUnRYNnVQQW9jSHpwOE56RDFlSlVyNy1EODA5S3ZrMXkyc2FhalRNTTlGaWNkX0lKbzdTbnpvZXJSZXZ2UlZrSUpMOWNuOXhJcE53THc?oc=5"
     },
     {
-      "published": "Mon, 21 Dec 2026 11:50:53 GMT",
-      "title": "[HK IPO] Brief Review of Kunlun Advanced Materials, Xin Tianxia, and Jingce Measurement & Control - Longbridge",
-      "source": "Longbridge",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOREExcXp0OHNqbkdqeDJ5UXJPcHlGbU5obkx0Q1I3cUhSd0NlVmNjYUZueUtFNUdCbS1iMXlZMlFiYjB6T2NYVWJnQWdNdEpxTzBn?oc=5"
-    },
-    {
       "published": "Fri, 18 Dec 2026 20:43:40 GMT",
       "title": "Orbia Breaks Ground on $400M St. Gabriel Plant, North America's First of Its Kind - Hoodline",
       "source": "Hoodline",
@@ -723,7 +725,7 @@
     }
   ],
   "equities": {
-    "as_of": "2026-12-25T18:50:24.319553+00:00",
+    "as_of": "2026-12-26T06:14:11.819823+00:00",
     "items": [
       {
         "ticker": "ALM",
@@ -817,7 +819,7 @@
   },
   "battery": {
     "latest": {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "lipf6": {
         "value": 117000,
         "low": 107000,
@@ -828,9 +830,9 @@
         "source": "Mysteel"
       },
       "lithium_carbonate": {
-        "value": 91100.0,
-        "low": 89200.0,
-        "high": 93000.0,
+        "value": 89500.0,
+        "low": 86800.0,
+        "high": 92200.0,
         "unit": "CNY/t",
         "label": "Battery-grade Li2CO3",
         "grade": "≥99.5%",
@@ -1469,6 +1471,14 @@
         "date": "2026-12-25",
         "lipf6": 117000,
         "lithium_carbonate": 91100.0,
+        "utilization_pct": 83.6,
+        "production_t_month": 30500.0,
+        "note": "auto collector"
+      },
+      {
+        "date": "2026-12-26",
+        "lipf6": 117000,
+        "lithium_carbonate": 89500.0,
         "utilization_pct": 83.6,
         "production_t_month": 30500.0,
         "note": "auto collector"
