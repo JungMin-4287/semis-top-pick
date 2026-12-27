@@ -1,7 +1,7 @@
 {
   "latest": {
-    "as_of": "2026-12-27T21:38:13.920870+08:00",
-    "source_date": "2026-12-26",
+    "as_of": "2026-12-28T06:28:41.623783+08:00",
+    "source_date": "2026-12-28",
     "prices": {
       "concentrate": {
         "value": 379000,
@@ -32,7 +32,7 @@
         "source": "Mysteel"
       },
       "wf6_5n": {
-        "value": 1801.0,
+        "value": 1785.0,
         "low": 1770.0,
         "high": 1800.0,
         "unit": "CNY/kg",
@@ -462,6 +462,15 @@
       "wc_powder": 830,
       "wf6_5n": 1801.0,
       "note": "auto collector"
+    },
+    {
+      "date": "2026-12-28",
+      "concentrate": 379000,
+      "apt": 565000,
+      "w_powder": 870,
+      "wc_powder": 830,
+      "wf6_5n": 1785.0,
+      "note": "auto collector"
     }
   ],
   "events": [
@@ -718,7 +727,7 @@
     }
   ],
   "equities": {
-    "as_of": "2026-12-27T13:38:12.883771+00:00",
+    "as_of": "2026-12-27T22:28:21.384333+00:00",
     "items": [
       {
         "ticker": "ALM",
