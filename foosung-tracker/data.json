@@ -1,6 +1,6 @@
 {
   "latest": {
-    "as_of": "2027-01-02T04:03:35.703869+08:00",
+    "as_of": "2027-01-02T14:46:24.613731+08:00",
     "source_date": "2027-01-01",
     "prices": {
       "concentrate": {
@@ -527,6 +527,13 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX0pYQndSdnBHMWNKd254OXdxMjhsOFNXbkx2WFZ6d0pXelotei1zSEozekFSQ0pVdExOazdpalY4RGRQckJVd0hLampfRTVMaHlMYnMxaDJFOUZmeHMweTZ1SS16aXhDaldOYXpLVGRGZm9uR3dIWkItQ2pWWWhXN1dhdGxTY2tUZTJPRDVXUkpuTW1L?oc=5"
     },
     {
+      "published": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "title": "Almonty’s South Korean Tungsten Plant Surpasses 55% of Capacity - Bloomberg",
+      "source": "Bloomberg",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZE1EVnJReXFKcHNEQWpMNG9Ed2d6eGc4bS1ibk5qU3I3NjExSFJDOXJUYjhXLTRTaEV2MjJoaXFrWS02Y21SaGxiM19JVVVidHlWYVU2VVhybUNfNzFacVRzVVhYbHhLc05rSVlQbF9XYkF3RV9Qc0NyVUdLSHoxUWdncDdyeEhDanNxX1I1RXpjQUxjTmdtUWJ0Wk96T3J3dFlVQ1hCM0xua1BiUWJwWWwyOA?oc=5"
+    },
+    {
       "published": "Mon, 21 Dec 2026 18:12:08 GMT",
       "title": "Global Tungsten & Powders announces a vital expansion of US tungsten capacity - National Security News",
       "source": "National Security News",
@@ -539,20 +546,6 @@
       "source": "Nasdaq",
       "stage": "mine/concentrate",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTdROEN2d0tVT0drRHBUdmV1WDJXaXc3M21hZHgwVFZzX1p5NGdYSlhOQmF5WFByTm9kdVNwek5TaFlKUlFVRHlvY1dKRm50Qm80bnYyWE84SmUzSkU1d18zTjNhMXl6bHNoMUpwakJLdlBLOWFGWTFCSnNJLUV4bGFReWdheWRKaGRiMXpGZVpKTHkydVJURzhpdXpyVWpoQy12OHk2U3R4aG5nQnRhZUMyc2pKdjg?oc=5"
-    },
-    {
-      "published": "Sun, 20 Dec 2026 08:00:00 GMT",
-      "title": "Almonty’s South Korean Tungsten Plant Surpasses 55% of Capacity - Bloomberg",
-      "source": "Bloomberg",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZE1EVnJReXFKcHNEQWpMNG9Ed2d6eGc4bS1ibk5qU3I3NjExSFJDOXJUYjhXLTRTaEV2MjJoaXFrWS02Y21SaGxiM19JVVVidHlWYVU2VVhybUNfNzFacVRzVVhYbHhLc05rSVlQbF9XYkF3RV9Qc0NyVUdLSHoxUWdncDdyeEhDanNxX1I1RXpjQUxjTmdtUWJ0Wk96T3J3dFlVQ1hCM0xua1BiUWJwWWwyOA?oc=5"
-    },
-    {
-      "published": "Thu, 31 Dec 2026 05:23:02 GMT",
-      "title": "Keeping Tungsten in the Loop - Cutting Tool Engineering",
-      "source": "Cutting Tool Engineering",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4ZHV4Z29oODJ1SC1LcDRYV2R2Ym5JRGZ1bDh2Mmt0MS1FbkxJSzRhcTZpMlAzVjl4R3NwWDJpZ3JjMnpHNThYR0NDOTFLLU9iVWlFcVFpMF9WekNtRmFRVkxnTXdPVzhu?oc=5"
     },
     {
       "published": "Sat, 26 Dec 2026 08:00:00 GMT",
@@ -569,11 +562,25 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDJNX3p0NG5KZVVVV2pXVzdILXpUZThRNUg5aXowbnI4T3NTM19wMmZSQUVCTDZnRzBZODc4ZS1laVBTaEs5R253dDZ5XzB5dlY1dXNlU2JISml1dHd3bnhycUd1UTRWM24ybWhGblM3Y08zckZ1QmVIaG5vWHJwRUxUN0xNdFJfT04xLTd5dElxNTNtUElkVVB0dl8yZVFpRVRxZ1B6Y3BNVHQzaEg1bA?oc=5"
     },
     {
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "title": "Heterophase tungsten oxide supports regulate interfacial oxygen reactivity for stable acidic oxygen evolution - Nature",
+      "source": "Nature",
+      "stage": "midstream",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBidHQyczdISmwtV2dLVFQ4RnMwTjNBQmhUUmhMTERNOHJ3MEhaWXhsN0pQcTRVNU9PT3JPeFJEZDF1NHY3VFBBVUY0WjBPbloyaXEya1hmWVQ0SFVHUl9R?oc=5"
+    },
+    {
       "published": "Thu, 24 Dec 2026 00:03:00 GMT",
       "title": "Almonty Industries Stock Jumps as Sangdong Tungsten Plant Reaches Steady State - Yahoo Finance",
       "source": "Yahoo Finance",
       "stage": "mine/concentrate",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmlub09ZbXVuNGNaVmY5RjlBQVJ1a1NmTVpQRDFiT1A5YlpBdk5IclBtZnZZWXV6NFBUYVVtVDMyWGhqWVVNd3JoRXdCUVdCRnV1YjJZOUZFTVJjX1dHUFdUejZ6bm9tOUY5RkdQaXR4bmNvemFKSkw0MXJQc1BlWHhLQVdaMEg2UmlORVdsSjctMFVrOGVnOGpvUXRuQlEtNWtRci1KQQ?oc=5"
+    },
+    {
+      "published": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "title": "Tungsten unwrought, bars/rods simply sintered, scrap (HS: 810191) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "source": "The Observatory of Economic Complexity",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTEMxLXoycUJQOFBnNXVRYXpXS1paM2ZET3I5QS1sNG1mWm1VQmxYcm9TeXo2My13XzhvX2NFcjN5SV9FSmVHTmdKLTMwOU1XdUpIaVVYOEYtRXhlMmVjSExjNGgtYkdQQ2Z0VFNubDZYLWlURWQ3S3NTRWNDR2hCV3dxckxsMC0z?oc=5"
     },
     {
       "published": "Mon, 21 Dec 2026 08:00:00 GMT",
@@ -590,13 +597,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lNmozX2V5X0UxMFZhdGpXREtkakM1bkRsRVUxR1U1YkFuZjhVZWlFNHFNT1hZY21mM3RlenRrbVA0bjdCODQ4TmFEZ3BIclZDR0Jab0pFTDRrd3BCZG1hMFJjU3FuRlZScWhYS3kydWswZWM?oc=5"
     },
     {
-      "published": "Tue, 29 Dec 2026 09:24:41 GMT",
-      "title": "Central Asia's Critical Minerals: Can the West Loosen China's Grip? - Radio Free Europe/Radio Liberty",
-      "source": "Radio Free Europe/Radio Liberty",
-      "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQek1kd2xYTk9hdnR2SXpFN1JsNHlLTUtwRG5Qa2dMeGNxaV9Jcjk2WVgwQnFZbkhhVUcyTWpUeG1yZUFyMTYzWlhrMWM4dmdnMVItWlhacm5meS1xT2NIa1pRQ08wb05ON1lRVlI5Ml93eEVVdUV0dWYxblVqMFlyYkUyZ0dLa0ptMk8ycNIBjwFBVV95cUxOejFsT0hLUzFuRjNsSmlBbFUxSEFTc083TkgxYmxIZEN1OVR4bHA0N2FIbkQ3MXhCQklKTHIxY2VjZGRBLTFTRkRkQ1ZMTWZWa1ZORzBROG52RHdmOVZLQVNCUjVna3dXdEZEOXVyeW1zdk1FNS1PaF9jcHVFY2tNdzFkQlBfNmEtLVJzRnVFRQ?oc=5"
-    },
-    {
       "published": "Tue, 22 Dec 2026 14:04:29 GMT",
       "title": "Farmonaut Identifies 17 Tungsten Targets in DR Congo After Prices More Than Triple in a Year - The Asheville Citizen Times",
       "source": "The Asheville Citizen Times",
@@ -604,11 +604,11 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaU8xc3RYdlEtRl91NldtN29UN0NRYUJ0Y1IyUGtxeHRwUVZGWnYwUl85aU0xM1UzZ1hxaWxKLUtrSDNMQmFlbFJ6TDB3Uk1nYjdtNkJGaVpZNEd1WjBzMHJKek9maVpsNUY2d2dQcnR1N0F2Wk5vM2lXRXNxOU1uU0RXQzNLLXhpU1VWNVhibHM0M2xjZnZ2WjlsaHRmTzJEY2NyT1RRM3FSVGVGODVSRUVFUGhvcHloanI5OFFkaFdXTk0yMXhCb19oVU1iYmtYUXQ4WkF3SEwzOTg3NHBqd2RlTzc?oc=5"
     },
     {
-      "published": "Thu, 24 Dec 2026 00:21:47 GMT",
-      "title": "Tungsten ores and concentrates (HS: 261100) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
-      "source": "The Observatory of Economic Complexity",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0amdkbjd1bzVPQnVHdUhQZHJTTXg1ZXZzU3FRTGZSc0MtbTJZREs4UHFZWkRCMEtDcDg0RGZJUEVxdEVvMXh0NzQyU0J4YWdOUENQeUdveGZWRDBXUzJldVN4b0JSeUhSU1NhOG9CNA?oc=5"
+      "published": "Tue, 29 Dec 2026 09:24:41 GMT",
+      "title": "Central Asia's Critical Minerals: Can the West Loosen China's Grip? - Radio Free Europe/Radio Liberty",
+      "source": "Radio Free Europe/Radio Liberty",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQek1kd2xYTk9hdnR2SXpFN1JsNHlLTUtwRG5Qa2dMeGNxaV9Jcjk2WVgwQnFZbkhhVUcyTWpUeG1yZUFyMTYzWlhrMWM4dmdnMVItWlhacm5meS1xT2NIa1pRQ08wb05ON1lRVlI5Ml93eEVVdUV0dWYxblVqMFlyYkUyZ0dLa0ptMk8ycNIBjwFBVV95cUxOejFsT0hLUzFuRjNsSmlBbFUxSEFTc083TkgxYmxIZEN1OVR4bHA0N2FIbkQ3MXhCQklKTHIxY2VjZGRBLTFTRkRkQ1ZMTWZWa1ZORzBROG52RHdmOVZLQVNCUjVna3dXdEZEOXVyeW1zdk1FNS1PaF9jcHVFY2tNdzFkQlBfNmEtLVJzRnVFRQ?oc=5"
     },
     {
       "published": "Fri, 25 Dec 2026 08:00:00 GMT",
@@ -639,6 +639,13 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTGFJWjhYZlJ0VVI0T1A5bThDRGd6QlZBX3pjSzJwSUpUenpKNW9Dc3dGQ2ZKb2dKR1o2U254c1ZFTURUSUJvbXhvV0pIYUF5ZHYzU0pYZ09ZVzFBUnFfTmlyVDNJZXJQWmI2UnhUcGp3azVWRmVIZFZWeG80cjdYb2FCNHItd01JZHBYTEMycmkwRTRYSlVnWTY1RlV2Yi0xa29CMC15MnBNSG12d0pUYWppWQ?oc=5"
     },
     {
+      "published": "Thu, 24 Dec 2026 00:21:47 GMT",
+      "title": "Tungsten ores and concentrates (HS: 261100) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
+      "source": "The Observatory of Economic Complexity",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0amdkbjd1bzVPQnVHdUhQZHJTTXg1ZXZzU3FRTGZSc0MtbTJZREs4UHFZWkRCMEtDcDg0RGZJUEVxdEVvMXh0NzQyU0J4YWdOUENQeUdveGZWRDBXUzJldVN4b0JSeUhSU1NhOG9CNA?oc=5"
+    },
+    {
       "published": "Tue, 22 Dec 2026 08:00:00 GMT",
       "title": "Tungsten Eagle Development Corp. (CSE: THOR) Completes Phase 1 Diamond Drilling Program at Liberty Ridge Tungsten Project - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -667,32 +674,11 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUlJkS3B5Q2Y5TU9CQktJUkstaFdhdW1LS1FVZFU0d3N6OWtHQjdCMUdJQi1NaVNyOEtYYjVLMTJTZDZBbHY5c3M1ZzRWOVVKcU93cEZSdEV4NGxWUkpHM2wtbXM3akZGMUJEbXpNVW9BZUEzQjdqUFBRbG00N0RsY1hDTXRva2hWOFZBVDNRTWFXXzczZG9aV01OdktCTmRXdklmRkRINkJ1MTZqX043UHU0Sm5Bd0pRd2dzVWNWdjlNNmZfcFdEejhER3R5ZlZhaXp2bldvV01xQQ?oc=5"
     },
     {
-      "published": "Wed, 30 Dec 2026 02:59:55 GMT",
-      "title": "Porous tungsten composites strengthen under rapid compression, study finds - Bioengineer.org",
-      "source": "Bioengineer.org",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUMtSmdUeHNrakF2U0w3OTZTZ3VVS0RBMFpzTE16UmlwRkNldHEwTkJNajBXMEJyanF3UjRJWXpWanRMUXJoaUx4azQyb2F5WC1xaHlWN1d5cmZNQmo4TUlCRmZaTUY5YkpJS0JiRFpmTWhFN0NXZWk2dXB1X0FMQWhPSkQwN09nZFR4ZkEyV2hRa2tvZnpxYmdEal8zeTA?oc=5"
-    },
-    {
-      "published": "Wed, 23 Dec 2026 02:22:08 GMT",
-      "title": "Endomines Extends Tungsten Mineralisation at Kuittila Following New Drilling Results - The Assay",
-      "source": "The Assay",
+      "published": "Fri, 01 Jan 2027 13:15:15 GMT",
+      "title": "Sangdong, Two Points Under - Quantisnow",
+      "source": "Quantisnow",
       "stage": "mine/concentrate",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd01weGlYRENfWmJOSl9lM0pvcHU5WFlvZzdneVN2dFRISXRYSVhKRkNVWGhzTTRYMUVUN29TdzdOWDFPa2l3bzJUbmI5ZU5aVDF4bzNScjBqYnkzdzRqcUd2Tm1ZMms2bEwtSzJxWERkNk1SSUd5Y0dYWHhtR1lWTzJEcXptTFE5cktITXc0ZEZsMzRDWEFmQktzVHg3N1hiZ0RocEN1UHBPM25lb3VLLXNlUW5hbUpTc2ZZbGlXakwtTmFTZng1Z2kyY3c?oc=5"
-    },
-    {
-      "published": "Wed, 23 Dec 2026 08:00:00 GMT",
-      "title": "Fox Tungsten Announces Grant of Stock Options and Investor Relations Engagement - InvestorNews",
-      "source": "InvestorNews",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDlrRmRyajVMWmJjNG01dnZQZVctS3prdlhpNE1wQXplLTcyTks1NHVaRXlQakZ1NG94RWhKbUx0a0x2ZW9MQldHY3dMRGgzd1NJR25FeVktRkhyNzlzUUtFRk9OX3JHc2R6M2tkYnVsSk9OTGtiQUtEUlJmRkk1WlA5ZUpzbHcxeldUc01ubEowclNDcGVvQ2NrT3Rha19RQVprb2RBamJOX25kU0Q2LXZIbUFZdV9W?oc=5"
-    },
-    {
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "title": "Tungsten West PLC - Reuters",
-      "source": "Reuters",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkOGhrWno4eVF1S2syckhNTk1jWk5MRzVSOWc3U2tmX2g1S01jajBrTkpZNGpxcGNBdWdjQnVhOE1uQ3RFTnFCdFhDQ09ST0EyeE5Cai1tSW43cVlYR21z?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0U0RVNWWTg4OXZTNnB2azEtb1dMY2pKbkRmWURxZFlvemtaY3I3V2ZJbXBndm5WdjVINk9WQ05DUVRSSWUxWmk5UXBDaHZOdmZoalUxTzhFYThaT2FrRVRVakVPN0xwQXlNcExvT1FPZENLZ2Ftd2otdnhzcncxdzVGR04wUWg1TW5DV2tXSGM?oc=5"
     },
     {
       "published": "Thu, 31 Dec 2026 00:31:55 GMT",
@@ -702,11 +688,32 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeDduVlJJV0RRVjliakwwTU1vTlhlOVZDRnQ4cXZhdFRqQVB6T2hteEI2RzZfcFRSSGFlQkd4VnN2ZHN0ZWNlbWNhZ2dCSzktb1VlMVRFaDg4cFBEQkt6Y0NqN29remVzOTQ3d0J1VDROOWdfay1MWlZxaUN3cHl3OUFOWkU5RDJKd0hzWnhGdTJUN0hC?oc=5"
     },
     {
+      "published": "Wed, 23 Dec 2026 02:22:08 GMT",
+      "title": "Endomines Extends Tungsten Mineralisation at Kuittila Following New Drilling Results - The Assay",
+      "source": "The Assay",
+      "stage": "mine/concentrate",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd01weGlYRENfWmJOSl9lM0pvcHU5WFlvZzdneVN2dFRISXRYSVhKRkNVWGhzTTRYMUVUN29TdzdOWDFPa2l3bzJUbmI5ZU5aVDF4bzNScjBqYnkzdzRqcUd2Tm1ZMms2bEwtSzJxWERkNk1SSUd5Y0dYWHhtR1lWTzJEcXptTFE5cktITXc0ZEZsMzRDWEFmQktzVHg3N1hiZ0RocEN1UHBPM25lb3VLLXNlUW5hbUpTc2ZZbGlXakwtTmFTZng1Z2kyY3c?oc=5"
+    },
+    {
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "title": "Tungsten West PLC - Reuters",
+      "source": "Reuters",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkOGhrWno4eVF1S2syckhNTk1jWk5MRzVSOWc3U2tmX2g1S01jajBrTkpZNGpxcGNBdWdjQnVhOE1uQ3RFTnFCdFhDQ09ST0EyeE5Cai1tSW43cVlYR21z?oc=5"
+    },
+    {
       "published": "Wed, 23 Dec 2026 18:45:00 GMT",
       "title": "Almonty Industries surges as Sangdong mine hits steady-state - Investing.com",
       "source": "Investing.com",
       "stage": "mine/concentrate",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaVNIMlo4UkNRMVJsVUFxSFUzOG9XUk9VdGFISlZ1YnpPSklCUm9Mcm15ak9jQ2NmNVZtUHVKYzV5VWw1Vm5YX1ZzbzZPVWRKZERMQnJENEFQemItVFpnSExpRlpXUVdQbkxWUFZ1TmpqOGI0ZW9YWUcxMFUwSUZiWUJwOHV5Tl8tNl9WZWh2clhaTG13ejB3cmU2TkwwWTVlbnR0dmMxQ1JkQzhQUkFDTHdSQ3RTUFU?oc=5"
+    },
+    {
+      "published": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "title": "Fox Tungsten Announces Grant of Stock Options and Investor Relations Engagement - InvestorNews",
+      "source": "InvestorNews",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDlrRmRyajVMWmJjNG01dnZQZVctS3prdlhpNE1wQXplLTcyTks1NHVaRXlQakZ1NG94RWhKbUx0a0x2ZW9MQldHY3dMRGgzd1NJR25FeVktRkhyNzlzUUtFRk9OX3JHc2R6M2tkYnVsSk9OTGtiQUtEUlJmRkk1WlA5ZUpzbHcxeldUc01ubEowclNDcGVvQ2NrT3Rha19RQVprb2RBamJOX25kU0Q2LXZIbUFZdV9W?oc=5"
     },
     {
       "published": "Thu, 31 Dec 2026 00:46:55 GMT",
@@ -716,25 +723,18 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnZFcllKcE94dGk1MHZIb1RZWFVjcmEyMjlud19QeTdBX040QTF1b0Rva3Iya1VnV1Q1ZW5OSEpsVkkxRGt2TVhJNnVxRGVpcGQySzNiWUFoVFNVVkdIdDNWdkhUSUtFcU1IT3Z6cGFucGxTZ09sR1lEZXNnUEJ4Q2JycFpHOExtLVpEMGljMHo0OFJZSXRxci1DYVJKbnUz?oc=5"
     },
     {
-      "published": "Thu, 24 Dec 2026 01:39:06 GMT",
-      "title": "Tungsten (wolfram): waste and scrap (HS: 810197) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
-      "source": "The Observatory of Economic Complexity",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DSWJGMjZuNGM5TUdTd1JLeENNRC10MDU0UHY1T0cyel91QkpHY1pSaExCRXEyQjJ3ME1WaDJVQ0pGNWV3Z1M3ZDBtZmxtSllHLXkxdFRsSk9RbXo0MTZOUGNtVlhxd2k5WFRaSi1xbXJfQQ?oc=5"
-    },
-    {
-      "published": "Wed, 30 Dec 2026 07:22:38 GMT",
-      "title": "Tinci Materials and CATL Sign Three-Year Agreement, Expected to Purchase 2.25 Million Tons of Electrolyte - Gasgoo",
-      "source": "Gasgoo",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaVRCWk9zYnA0d3VtSmVNbFVzdGdhZjl0T2UxQ0s5SmNVVWZCR3M2MjREWWhiV2hSb3FtR2lTbG54UEM1QjdycGd5NlZkbUlOMFVEQUVoWnhDcVFudGlfck5OM1V1dGpwd3c2dkRUZEZFLUNmQm1nOW04emdIUEFMRDI4emtEZ0FXT0YxRy1WcmVOVEk2cXdrcXl1NkU0ZW5Id2hkV3BYVWRPSXVrenVGb19zeEtkV1NmeUt2NDVVQUtNQjVxMHg0ZGhtZUFTOFY5U3FFcGF2LW5Jb3VqZkpncmJ0aXo5c0RGR20zTzNqZWFoSDNNYUE?oc=5"
-    },
-    {
       "published": "Tue, 29 Dec 2026 05:42:36 GMT",
       "title": "China's Tinci Falls Despite Landing Long-Term Order for Lithium Battery Materials From CATL - Yicai Global",
       "source": "Yicai Global",
       "stage": "materials",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVjIyLWUxZTc3RFhQZDlWbzh2elhPZUotaDVGYWduQkZDYko4ZllrTVY2WXJ5dVpPamNhQkNmNU55T044VTRMS1EwX0ttdTJmaXpTbDA0Y25KVXdyT3kwTzZkenZjNTA3bGxBWV8wWklWdlhWMFdBYVRJM19POVlyTkd5dWFvaTF3cmxaSm9UYmZqZ2JmVUVfNGVxM3JMWnMxYlZZMDI3QkNMRzAtQmJLQVFPby1xbkwxbnJYMGpTZXM?oc=5"
+    },
+    {
+      "published": "Thu, 31 Dec 2026 10:55:56 GMT",
+      "title": "Tinci Materials, Gotion High-Tech Deepen Strategic Cooperation in Battery Materials - Gasgoo",
+      "source": "Gasgoo",
+      "stage": "materials",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOclBwZlFUeFZxY3JxN3FfODhQSjEycGJrWGNaa3NyZ2NKaXd4c2VSa2xnM013bEJoVEhqOXl6bWxXZXdMdmVrVVpjc0NSeTdiNFJKM0Nza0U5MzRLQy1veV9nTURSX091N2FuNDltSGJyQmktNEhSRHRaZDI5QjZzei01Y0tTdU92TkFiVXp3aDRzU2dsSTRmV0pxdk9ESGkzRllNaGxBbG4zRHpkdDFvc1RDT2VYa0lza1FCSHk4bFJxM3JMb3NFeFJvSFhsOGNlbjh1ODRFS20waW5m?oc=5"
     },
     {
       "published": "Tue, 29 Dec 2026 01:18:00 GMT",
@@ -758,13 +758,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYjhLLWo5Y2VNZGtOZ01jaFZYTUV4TDZNWERQQTdhY1hteUJJWUQzajJJUU4wOUJMbHF6UXBrWjdvcWZ3a0ZEbUk1Znk4T3kteFhZczFKMV95Z0liQ1FWa3pHbWVEdndCUklwOGR1WGdYZWVkZHc?oc=5"
     },
     {
-      "published": "Thu, 31 Dec 2026 10:55:56 GMT",
-      "title": "Tinci Materials, Gotion High-Tech Deepen Strategic Cooperation in Battery Materials - Gasgoo",
-      "source": "Gasgoo",
-      "stage": "materials",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOclBwZlFUeFZxY3JxN3FfODhQSjEycGJrWGNaa3NyZ2NKaXd4c2VSa2xnM013bEJoVEhqOXl6bWxXZXdMdmVrVVpjc0NSeTdiNFJKM0Nza0U5MzRLQy1veV9nTURSX091N2FuNDltSGJyQmktNEhSRHRaZDI5QjZzei01Y0tTdU92TkFiVXp3aDRzU2dsSTRmV0pxdk9ESGkzRllNaGxBbG4zRHpkdDFvc1RDT2VYa0lza1FCSHk4bFJxM3JMb3NFeFJvSFhsOGNlbjh1ODRFS20waW5m?oc=5"
-    },
-    {
       "published": "Mon, 28 Dec 2026 12:25:00 GMT",
       "title": "China Evening Filings Roundup: Tinci Materials Locks In 2.25 Million-Ton Electrolyte Supply Deal With CATL; Flat Glass to Build 3.125 Billion-Yuan Plant in Oman - BigGo Finance",
       "source": "BigGo Finance",
@@ -773,7 +766,7 @@
     }
   ],
   "equities": {
-    "as_of": "2027-01-01T20:03:34.819529+00:00",
+    "as_of": "2027-01-02T06:46:23.835095+00:00",
     "items": [
       {
         "ticker": "ALM",
